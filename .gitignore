@@ -1,0 +1,8 @@
+uploads/*
+!uploads/cars/
+!uploads/gallery/
+!uploads/pending/
+uploads/cars/*
+uploads/gallery/*
+uploads/pending/*
+!**/.gitkeep
